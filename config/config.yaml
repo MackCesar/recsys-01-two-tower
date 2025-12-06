@@ -1,0 +1,10 @@
+model:
+  type: two_tower
+  embedding_dim: 32
+  user_feature_dim: 16
+  item_feature_dim: 16
+
+train:
+  batch_size: 32
+  epochs: 1
+  lr: 1e-3
